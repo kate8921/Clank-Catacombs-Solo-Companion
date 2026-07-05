@@ -1,4 +1,4 @@
-Clank! Catacombs Solo Companion
+Clank Catacombs Solo Companion
 非公式ソロコンパニオンアプリ
 
 ■このアプリでできること
